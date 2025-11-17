@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Аню, знайди ключик ❤️</title>
+<style>
+    body { font-family: Arial; text-align: center; margin-top: 60px; }
+    #heart { font-size: 100px; cursor: pointer; user-select: none; }
+    #key { font-size: 40px; display: none; margin-top: 20px; }
+</style>
+</head>
+<body>
+
+<h1>Аню, знайди ключик 🔐❤️</h1>
+<p>Торкнись сердечка 💕</p>
+
+<div id="heart">❤️</div>
+<div id="key">✨ Ти знайшла ключик! ✨<br>🔑</div>
+
+<script>
+function showKey(){ document.getElementById("key").style.display = "block"; }
+document.getElementById("heart").addEventListener("click", showKey);
+document.getElementById("heart").addEventListener("touchstart", showKey);
+</script>
+
+</body>
+</html>
